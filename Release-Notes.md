@@ -1,0 +1,2 @@
+## Removed `changeRing` in favor of `sub`
+Previously, `changeRing` was used to change the coefficient ring of the `Arrangement`. What we've done instead is added a much more general `sub` method that allows you to, for instance, apply a `RingMap` to an `Arrangement`. The old functionality of `changeRing` can now be accessed as follows: If `arr` is an arrangement over `ZZ`, then we can change it to be over `QQ` by `sub(arr, QQ**(ring arr))`.
