@@ -5,5 +5,7 @@ Previously, `changeRing` was used to change the coefficient ring of the `Arrange
 
 Since `changeRing` has been removed, we've also changed the functionality of `Arrangement ** Ring`, which previously was a synonym of `changeRing`. Now, `Arrangement ** Ring` is defined as `(arr, R) -> sub(arr, R)`.
 
+GD: I think we should revisit this, since if an arrangement is defined over `ZZ[x,y,z]` then `** QQ` might be expected to give an arrangement over `QQ[x,y,z]`. 
+
 # Other changes
 ## Added interface with `Matroids` package
