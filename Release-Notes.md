@@ -7,6 +7,9 @@ Since `changeRing` has been removed, we've also changed the functionality of `Ar
 
 GD: I think we should revisit this, since if an arrangement is defined over `ZZ[x,y,z]` then `** QQ` might be expected to give an arrangement over `QQ[x,y,z]`. 
 
+## Other
+* `coefficients arr` now returns a matrix over `coefficientRing ring arr` rather than over `ring arr`.
+
 # Other changes
 * Added interface with `Matroids` package: Calling `matroid arr` will return the `Matroid` of the central arrangement `arr`.
 * Added the ability to specify names of vertices when creating a graphic arrangement.
