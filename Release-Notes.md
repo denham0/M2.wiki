@@ -13,3 +13,4 @@ GD: I think we should revisit this, since if an arrangement is defined over `ZZ[
 # Other changes
 * Added interface with `Matroids` package: Calling `matroid arr` will return the `Matroid` of the central arrangement `arr`.
 * Added the ability to specify names of vertices when creating a graphic arrangement.
+* Added `hyperplanes` as a synonym for `tolist`.
