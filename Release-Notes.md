@@ -20,3 +20,5 @@ AS: Fixed.
 * Added `hyperplanes` as a synonym for `tolist`.
 * Added `genericArrangement`
 * Added `makeEssential`
+* `circuits` now uses the `Matroids` package
+* `orlikSolomon` now uses the new version of `circuits` by default. The old way can be accessed via the `Strategy=>Classic` option.
