@@ -15,3 +15,4 @@ GD: I think we should revisit this, since if an arrangement is defined over `ZZ[
 * Added the ability to specify names of vertices when creating a graphic arrangement.
 * Added `hyperplanes` as a synonym for `tolist`.
 * Added `genericArrangement`
+* Added `makeEssential`
